@@ -2,7 +2,6 @@
 
 Discord bot that pings a role when your Minecraft server comes online/offline, and shows live stats with a `/stats` command.
 
-Built this so I'd stop getting asked "is the server up?" 😅
 
 ## Features
 - Pings a role when the server turns on or off
